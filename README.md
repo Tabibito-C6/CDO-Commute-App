@@ -2,7 +2,7 @@
 
 A lightweight, mobile-friendly web application built to help commuters navigate Cagayan de Oro City (CDO). It combines interactive mapping, local route calculation, live weather conditions, and peak-hour travel time estimation using open-source data APIs.
 
-**Live Demo:** [https://\<your-username\>.github.io/\<your-repo-name\>/](https://<your-username>.github.io/<your-repo-name>/)
+**Live Demo:** https://tabibito-c6.github.io/CDO-Commute-App/
 
 ---
 
